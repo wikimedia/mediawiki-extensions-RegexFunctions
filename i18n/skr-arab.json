@@ -1,12 +1,19 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"regexfunctions-desc": "باقاعدہ اظہار تجزیہ کار فنکشن",
 	"regexfunctions-arg-pattern": "نمونہ ترتیب نال",
+	"regexfunctions-arg-multiline": "کئی سطراں",
 	"regexfunctions-arg-caseless": "جماعتاں",
+	"regexfunctions-arg-ungreedy": "غیر لالچی",
+	"regexfunctions-arg-extended": "وسیع",
+	"regexfunctions-arg-dotall": "ڈاٹ سب",
 	"regexfunctions-arg-then": "وت",
 	"regexfunctions-arg-else": "وکھرا",
-	"regexfunctions-arg-piece": "ٹوٹا"
+	"regexfunctions-arg-piece": "ٹوٹا",
+	"regexfunctions-arg-replacement": "تبدیلی"
 }
